@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Video Resources — Pratik Chaudhary</title>
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png?v=1788334597">
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #0b0b0f;
+      color: #f5f5f7;
+      text-align: center;
+      padding: 24px;
+    }
+    .box { max-width: 420px; }
+    .spinner {
+      width: 36px;
+      height: 36px;
+      margin: 0 auto 18px;
+      border: 3px solid rgba(255, 255, 255, 0.2);
+      border-top-color: #f5f5f7;
+      border-radius: 50%;
+      animation: spin 0.8s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    h1 { font-size: 18px; font-weight: 600; margin: 0 0 8px; }
+    p { font-size: 14px; opacity: 0.7; margin: 0; }
+    a { color: #7ab8ff; }
+  </style>
+<script type="module" src="assets/analytics.js"></script>
+    <script type="text/javascript">
+      var bit_assist_={ api: {"base":"https://home.pratiktharu.com.np/wp-json/bit-assist/v1","separator":"?"}};
+      (function () { var s=document.createElement('script'); s.type='text/javascript'; s.async=true; s.src='https://home.pratiktharu.com.np/wp-content/plugins/bit-assist/iframe/bit-assist.js'; t=document.getElementsByTagName('script')[0]; t.parentNode.insertBefore(s, t) })()
+    </script>
+</head>
+<body>
+  <div class="box">
+    <div class="spinner" id="spinner"></div>
+    <h1 id="title">Opening resources&hellip;</h1>
+    <p id="msg">Redirecting you to the video sources PDF.</p>
+  </div>
+
+  <script>
+    (function () {
+      var titleEl = document.getElementById('title');
+      var msgEl = document.getElementById('msg');
+      var spinner = document.getElementById('spinner');
+
+      function fallback(message) {
+        spinner.style.display = 'none';
+        titleEl.textContent = 'Resource not found';
+        msgEl.innerHTML = (message || 'We couldn\u2019t find a PDF for this video.') +
+          ' Taking you to the <a href="resources.html">resources page</a>&hellip;';
+        setTimeout(function () {
+          window.location.replace('/resources.html');
+        }, 2500);
+      }
+
+      // Extract the video number from the path, e.g. /videos/789 or /videos/789/
+      var match = window.location.pathname.match(/^\/videos\/([^\/]+)\/?$/i);
+      var id = match ? decodeURIComponent(match[1]).trim() : '';
+
+      if (!id) {
+        // Bare /videos or /videos/ — just go to the resources page.
+        window.location.replace('/resources.html');
+        return;
+      }
+
+      // Only allow safe characters (digits/letters) to prevent odd redirects.
+      if (!/^[A-Za-z0-9_-]+$/.test(id)) {
+        fallback();
+        return;
+      }
+
+      fetch('/data/pdfs.json', { cache: 'no-cache' })
+        .then(function (res) {
+          if (!res.ok) throw new Error('HTTP ' + res.status);
+          return res.json();
+        })
+        .then(function (list) {
+          if (!Array.isArray(list)) throw new Error('Bad list');
+
+          var wanted = (id + '.pdf').toLowerCase();
+          var found = null;
+          for (var i = 0; i < list.length; i++) {
+            var name = String(list[i]);
+            if (name.toLowerCase() === wanted) { found = name; break; }
+          }
+
+          // Also try matching just the leading number, e.g. /videos/687
+          // when the file is stored as 687.pdf (exact) — already covered above,
+          // but this handles zero-padded requests like /videos/0687.
+          if (!found && /^\d+$/.test(id)) {
+            var num = String(parseInt(id, 10));
+            var wantedNum = (num + '.pdf').toLowerCase();
+            for (var j = 0; j < list.length; j++) {
+              var n2 = String(list[j]);
+              if (n2.toLowerCase() === wantedNum) { found = n2; break; }
+            }
+          }
+
+          if (found) {
+            window.location.replace('/resources/' + encodeURIComponent(found));
+          } else {
+            fallback('No sources PDF exists for video #' + id + '.');
+          }
+        })
+        .catch(function () {
+          // If the list can't load, try the direct PDF path as a best effort.
+          window.location.replace('/resources/' + encodeURIComponent(id) + '.pdf');
+        });
+    })();
+  </script>
+    </body>
+</html>

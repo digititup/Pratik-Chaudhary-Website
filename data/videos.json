@@ -1,0 +1,178 @@
+{
+  "categories": [
+    {
+      "color": "#018d2e",
+      "emoji": "🤖",
+      "id": "tech",
+      "name": "Technology & AI",
+      "quiz": true
+    },
+    {
+      "color": "#0d8a6d",
+      "emoji": "🌍",
+      "id": "world",
+      "name": "Economy & World",
+      "quiz": true
+    },
+    {
+      "color": "#d6367f",
+      "emoji": "🎭",
+      "id": "society",
+      "name": "Society & Rights",
+      "quiz": true
+    },
+    {
+      "color": "#e04343",
+      "emoji": "🗳️",
+      "id": "politics",
+      "name": "Policy & Governance",
+      "quiz": true
+    },
+    {
+      "color": "#2e7ce4",
+      "emoji": "🔬",
+      "id": "science",
+      "name": "Science & Engineering",
+      "quiz": true
+    },
+    {
+      "color": "#17953f",
+      "emoji": "🌳",
+      "id": "environment",
+      "name": "Environment",
+      "quiz": true
+    },
+    {
+      "color": "#d3641e",
+      "emoji": "🧭",
+      "id": "stories",
+      "name": "Productivity & Stories",
+      "quiz": true
+    }
+  ],
+  "config": {
+    "latestNumber": 15,
+    "latestVideoId": "2tZMlG5KZBU",
+    "autoNumberFloor": 1,
+    "note": "Official videos catalog for Pratik Chaudhary channel."
+  },
+  "corrections": [
+
+  ],
+  "shorts": [
+    "-ysj9kfpgzo",
+    "ZiwaBCvdEtU",
+    "GSl17LsbpE4",
+    "rbQErZEaBpM",
+    "ctNrLl6U-oI",
+    "kv2hh62Tfak",
+    "UkJWCBmipMc"
+  ],
+  "videos": [
+    {
+      "number": 15,
+      "videoId": "2tZMlG5KZBU",
+      "title": "Decoding Technology & The Future of Digital Economy in Nepal",
+      "category": "tech",
+      "date": "2026-09-01"
+    },
+    {
+      "number": 14,
+      "videoId": "Og1QHNBlUpg",
+      "title": "फेसबुकमा हालेको फोटो मिडिया वा अरूले बिना अनुमति प्रयोग गर्न पाउँछन्? Cyber Law & Digital Rights",
+      "category": "tech",
+      "date": "2026-08-31"
+    },
+    {
+      "number": 13,
+      "videoId": "VJcx64BvP2M",
+      "title": "I Visited Yatri P2: Inside Nepal's Made-In-Nepal EV Revolution",
+      "category": "tech",
+      "date": "2026-08-26"
+    },
+    {
+      "number": 12,
+      "videoId": "-ysj9kfpgzo",
+      "title": "18-Hour Energy Secret: The Science of High Focus & Productivity",
+      "category": "stories",
+      "date": "2026-08-26"
+    },
+    {
+      "number": 11,
+      "videoId": "hGUuLQaL9gI",
+      "title": "The Inhouse IT Team of Nepal Government: How Tech is Built Inside",
+      "category": "politics",
+      "date": "2026-08-25"
+    },
+    {
+      "number": 10,
+      "videoId": "GSl17LsbpE4",
+      "title": "Indian Number Plate Cars in Nepal: Customs, Rules & Taxation",
+      "category": "world",
+      "date": "2026-08-24"
+    },
+    {
+      "number": 9,
+      "videoId": "ZiwaBCvdEtU",
+      "title": "Performance Agreements in Governance: Accountability in Nepal",
+      "category": "politics",
+      "date": "2026-08-23"
+    },
+    {
+      "number": 8,
+      "videoId": "rbQErZEaBpM",
+      "title": "The Science Behind Road Sinkholes & Potholes in Kathmandu",
+      "category": "science",
+      "date": "2026-08-22"
+    },
+    {
+      "number": 7,
+      "videoId": "CXJo3bXvOi0",
+      "title": "Decoding the Real Cost of a 25-Minute Domestic Flight in Nepal",
+      "category": "world",
+      "date": "2026-08-21"
+    },
+    {
+      "number": 6,
+      "videoId": "DHLrxr6W16s",
+      "title": "Google AI Plus Free for Nepali Students: Gemini & AI Ecosystem",
+      "category": "tech",
+      "date": "2026-08-20"
+    },
+    {
+      "number": 5,
+      "videoId": "ctNrLl6U-oI",
+      "title": "Heat Waves in Nepalgunj & Terai: Climate Crisis & Urban Planning",
+      "category": "environment",
+      "date": "2026-08-13"
+    },
+    {
+      "number": 4,
+      "videoId": "2wB8aNNzYoI",
+      "title": "Inside NAIMA Auto Show: The Rise of Electric Vehicles in Nepal",
+      "category": "tech",
+      "date": "2026-08-11"
+    },
+    {
+      "number": 3,
+      "videoId": "kv2hh62Tfak",
+      "title": "What Nirmal Purja Actually Achieved: The 14 Peaks Record",
+      "category": "stories",
+      "date": "2026-08-03"
+    },
+    {
+      "number": 2,
+      "videoId": "aK_RPqNULQc",
+      "title": "Why 18-Year-Old Nepalis Are Skipping College for Japan",
+      "category": "society",
+      "date": "2026-08-02"
+    },
+    {
+      "number": 1,
+      "videoId": "UkJWCBmipMc",
+      "title": "Digital Driving License & Smart Card Systems in Nepal",
+      "category": "politics",
+      "date": "2026-08-01"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Earth Explorer &amp; Story Map — Pratik Chaudhary</title>
+  <meta name="description" content="Explore Pratik Chaudhary's investigative explainers and video deep dives across an interactive 3D Earth Globe. Discover data, facts, and geographic context.">
+  <meta property="og:title" content="3D Earth Explorer &amp; Story Map — Pratik Chaudhary">
+  <meta property="og:description" content="Interactive 3D Earth Map visualizing video stories, investigative breakdowns, and geopolitical analysis.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/pratik-hero.png">
+  <meta name="theme-color" content="#080d0a">
+
+  <link rel="icon" type="image/png" sizes="96x96" href="assets/favicon-96.png">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <!-- Bit Assist Widget -->
+  <script type="text/javascript">
+    var bit_assist_={ api: {"base":"https://home.pratiktharu.com.np/wp-json/bit-assist/v1","separator":"?"}};
+    (function () { var s=document.createElement('script'); s.type='text/javascript'; s.async=true; s.src='https://home.pratiktharu.com.np/wp-content/plugins/bit-assist/iframe/bit-assist.js'; t=document.getElementsByTagName('script')[0]; t.parentNode.insertBefore(s, t) })()
+  </script>
+
+  <link rel="stylesheet" href="assets/styles.css?v=1788339979">
+  <link rel="stylesheet" href="assets/personal.css?v=1788339979">
+  <link rel="stylesheet" href="assets/earth-explorer.css?v=1788339979">
+</head>
+<body class="map-page">
+
+<div id="curtain"><div style="text-align:center">
+  <div class="curtain-mark"><span class="wordmark"><span class="wm-dot"><img src="assets/profile-logo.png" alt="" width="62" height="62" decoding="async"></span><span class="wm-name">Pratik&nbsp;<i>Chaudhary</i></span></span></div>
+  <div class="curtain-bar"><i></i></div>
+</div></div>
+
+<!-- ================= HEADER ================= -->
+<header data-noedit class="stuck">
+  <div class="bar">
+    <a class="logo" href="index.html" aria-label="Pratik Chaudhary Home">
+      <span class="wordmark"><span class="wm-dot"><img src="assets/profile-logo.png" alt="" width="62" height="62" decoding="async"></span><span class="wm-name">Pratik&nbsp;<i>Chaudhary</i></span></span>
+    </a>
+    <nav class="links" aria-label="Main Navigation">
+      <a href="index.html#who">Who am I</a>
+      <a href="map.html" class="here" aria-current="page">3D Earth Explorer</a>
+      <a href="resources.html">Videos &amp; Sources</a>
+      <a href="index.html#work">My Work</a>
+      <a href="work-with-me.html">Work With Me</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary btn-sm btn-ac" href="https://academy.pratiktharu.com.np" target="_blank" rel="noopener" aria-label="Pratik Chaudhary Academy"><span><img class="btn-logo" src="assets/academy-logo-white.png" alt="Pratik Chaudhary Academy" width="330" height="94" decoding="async"> →</span></a>
+      <button class="burger" type="button" aria-label="Menu" aria-controls="drawer" aria-expanded="false"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<div id="scrim" data-noedit></div>
+<aside id="drawer" data-noedit aria-label="Site menu">
+  <div class="dr-top">
+    <span class="wordmark"><span class="wm-dot"><img src="assets/profile-logo.png" alt="" width="62" height="62" decoding="async"></span><span class="wm-name">Pratik&nbsp;<i>Chaudhary</i></span></span>
+    <button class="dr-close" aria-label="Close">&times;</button>
+  </div>
+  <div class="dr-sec">
+    <div class="dr-label">Pages</div>
+    <div class="dr-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#who">Who am I</a>
+      <a href="map.html">3D Earth Explorer</a>
+      <a href="resources.html">Videos &amp; Sources</a>
+      <a href="index.html#work">My Work</a>
+      <a href="work-with-me.html">Work With Me</a>
+    </div>
+  </div>
+  <div class="dr-sec">
+    <div class="dr-label">Platforms</div>
+    <div class="dr-links">
+      <a href="https://academy.pratiktharu.com.np" target="_blank" rel="noopener">Pratik Chaudhary Academy</a>
+      <a href="https://www.youtube.com/@PratikkChaudhary" target="_blank" rel="noopener">YouTube Channel</a>
+      <a href="mailto:digititup@gmail.com">digititup@gmail.com</a>
+    </div>
+  </div>
+  <div class="dr-foot">
+    <a class="btn btn-primary" href="https://academy.pratiktharu.com.np" target="_blank" rel="noopener"><span>Visit the Academy →</span></a>
+    <div class="dr-social">
+      <a href="https://www.youtube.com/@PratikkChaudhary" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://www.facebook.com/pratikchaudhary6" target="_blank" rel="noopener">Facebook</a>
+      <a href="https://www.instagram.com/pratikkchaudhary/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@pratikkchaudhary" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.linkedin.com/in/pratikchaudhary1/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </div>
+</aside>
+
+<!-- Space Atmosphere Backdrop -->
+<div class="space-bg"></div>
+
+<!-- 3D Globe WebGL Container -->
+<div id="globe-canvas-container"></div>
+
+<!-- Floating 2D Tooltip on Pin Hover -->
+<div id="pin-tooltip" class="pin-tooltip">
+  <div class="pin-tooltip-title">Title</div>
+  <div class="pin-tooltip-sub">Location</div>
+</div>
+
+<!-- Floating Helper Hint -->
+<!-- Floating Helper Hint (Center Left) -->
+<div class="globe-hint">
+  <div class="globe-hint-item"><i>🖱️</i> <span>Drag</span> to rotate 3D globe</div>
+  <div class="globe-hint-item"><i>🔍</i> <span>Scroll</span> to zoom in/out</div>
+  <div class="globe-hint-item"><i>📍</i> <span>Click pin</span> to open video dossier</div>
+</div>
+
+<!-- Floating UI Overlay -->
+<div class="map-ui-layer">
+  <!-- Top Control Bar -->
+  <div class="map-top-bar">
+    <div class="map-headline">
+      <span class="map-badge"><span class="live-dot"></span> Interactive 3D Map</span>
+      <div class="map-title">Geospatial <i>Story Map</i></div>
+    </div>
+
+    <div class="map-filter-group">
+      <div class="map-search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="map-search-input" type="text" placeholder="Search locations or topics..." aria-label="Search map">
+      </div>
+      <button class="cat-filter-btn active" data-cat="all">All Stories</button>
+      <button class="cat-filter-btn" data-cat="tech">🤖 AI &amp; Tech</button>
+      <button class="cat-filter-btn" data-cat="economy">✈️ Aviation &amp; Cost</button>
+      <button class="cat-filter-btn" data-cat="climate">🌳 Climate &amp; Terai</button>
+      <button class="cat-filter-btn" data-cat="global">🌍 Global</button>
+      <button id="tour-btn" class="tour-btn">🚀 <span>Start World Tour</span></button>
+    </div>
+  </div>
+
+  <!-- Bottom Location Carousel Tray -->
+  <div class="map-bottom-tray">
+    <div id="pin-carousel" class="pin-carousel"></div>
+  </div>
+</div>
+
+<!-- Slide-out Side Dossier Drawer -->
+<div id="dossier-panel" class="dossier-panel">
+  <div class="dossier-header">
+    <div class="dossier-meta">
+      <span id="dossier-cat" class="map-badge">Topic</span>
+      <span id="dossier-coords" class="dossier-coords">00.00° N, 00.00° E</span>
+    </div>
+    <button id="dossier-close" class="dossier-close" aria-label="Close">&times;</button>
+  </div>
+  <div class="dossier-body">
+    <div id="dossier-video-container" class="dossier-video"></div>
+    <div>
+      <div id="dossier-loc" style="font-size:12px;font-weight:800;color:var(--tq-2);text-transform:uppercase;letter-spacing:0.08em;margin-bottom:4px">Location</div>
+      <h3 id="dossier-title" class="dossier-title">Video Title</h3>
+    </div>
+    <div class="dossier-takeaway">
+      <h5>💡 Key Insight &amp; Takeaway</h5>
+      <p id="dossier-takeaway-text">Takeaway content...</p>
+    </div>
+    <p id="dossier-desc" class="dossier-desc">Description...</p>
+    <div class="dossier-actions">
+      <a id="dossier-watch-btn" class="btn btn-primary" href="https://www.youtube.com/@PratikkChaudhary" target="_blank" rel="noopener"><span>Watch Full Video on YouTube ↗</span></a>
+      <a class="btn btn-ghost" href="resources.html"><span>Research Sources →</span></a>
+    </div>
+  </div>
+</div>
+
+<!-- Three.js & Controls (Loaded locally for instant zero-latency 60fps performance) -->
+<script src="assets/three.min.js"></script>
+<script src="assets/OrbitControls.js"></script>
+<script src="assets/app.js?v=1788339979"></script>
+<script src="assets/earth-explorer.js?v=1788339979"></script>
+
+</body>
+</html>
