@@ -1,5 +1,5 @@
 /* ============================================================================
-   dhruvrathee.com — shared behaviour
+   digititup.com — shared behaviour
    Mirrors the Pratik Chaudhary Academy site: curtain, cursor, progress bar,
    sticky header, reveal-on-scroll, masked line reveals, card light-follow,
    count-ups, drawer menu, forms.
@@ -18,7 +18,7 @@
       c.classList.add('gone');
       document.body.classList.add('ready');
       kickHero();
-    }, reduced ? 0 : 620);
+    }, reduced ? 0 : 900);
   }
   window.addEventListener('load', dropCurtain);
   setTimeout(dropCurtain, 2600); // safety net if an asset stalls
@@ -241,6 +241,13 @@
     if (e.key !== 'Escape') return;
     if (document.body.classList.contains('menu-open')) setMenu(false);
   });
+  // highlight the page you're on in the sidebar
+  (function () {
+    var page = (location.pathname.split('/').pop() || 'index.html');
+    document.querySelectorAll('#drawer .dr-nav a').forEach(function (a) {
+      if (a.getAttribute('href') === page) a.classList.add('here');
+    });
+  })();
   document.querySelectorAll('#drawer a').forEach(function (a) {
     a.addEventListener('click', function () { setMenu(false); });
   });

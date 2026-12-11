@@ -1,5 +1,5 @@
 /* ============================================================================
-   dhruvrathee.com — quiz share card
+   digititup.com — quiz share card
    ----------------------------------------------------------------------------
    DRQSHARE.open({score,total,catName,catEmoji,streak,verdict,daily,grid,
    dailyDate}) draws a 1080x1350 (4:5) share card on a canvas, shows it in a
@@ -11,7 +11,7 @@ var DRQSHARE = (function () {
   'use strict';
 
   var W = 1080, H = 1350;
-  var SITE = 'dhruvrathee.com/quiz';
+  var SITE = 'digititup.com/quiz';
   var lastBlob = null, lastData = null;
 
   function $(s, r) { return (r || document).querySelector(s); }
@@ -232,36 +232,36 @@ var DRQSHARE = (function () {
     function (d) {
       return 'Aaj ka Pratik Chaudhary Daily Quiz (' + d.dailyDate + ') ho gaya \u2014 mera score: ' + d.score + '/' + d.total + '!\n' +
         (d.grid ? d.grid + '\n' : '') +
-        'Sabko ek hi 5 sawaal milte hain aur sirf ek attempt. Tum bhi khel ke dikhao: https://dhruvrathee.com/quiz.html#daily';
+        'Sabko ek hi 5 sawaal milte hain aur sirf ek attempt. Tum bhi khel ke dikhao: https://digititup.com/quiz.html#daily';
     },
     function (d) {
       return 'Just finished today\u2019s Pratik Chaudhary Daily Quiz (' + d.dailyDate + ') and scored ' + d.score + '/' + d.total + '.\n' +
         (d.grid ? d.grid + '\n' : '') +
-        'Same 5 questions for everyone, one attempt only \u2014 no cheating possible! Try it before midnight: https://dhruvrathee.com/quiz.html#daily';
+        'Same 5 questions for everyone, one attempt only \u2014 no cheating possible! Try it before midnight: https://digititup.com/quiz.html#daily';
     },
     function (d) {
       return d.score + '/' + d.total + ' in today\u2019s Pratik Chaudhary Daily Quiz (' + d.dailyDate + ')!\n' +
         (d.grid ? d.grid + '\n' : '') +
-        'Ghar mein sab try kar rahe hain \u2014 ab tumhari baari. Ek din, ek attempt: https://dhruvrathee.com/quiz.html#daily';
+        'Ghar mein sab try kar rahe hain \u2014 ab tumhari baari. Ek din, ek attempt: https://digititup.com/quiz.html#daily';
     },
     function (d) {
       return 'Challenge for you: I got ' + d.score + '/' + d.total + ' in the Pratik Chaudhary Daily Quiz (' + d.dailyDate + ').\n' +
         (d.grid ? d.grid + '\n' : '') +
-        'Everyone in the world gets the same questions today. Beat my score if you can: https://dhruvrathee.com/quiz.html#daily';
+        'Everyone in the world gets the same questions today. Beat my score if you can: https://digititup.com/quiz.html#daily';
     }
   ];
   var TOPIC_LINES = [
     function (d) {
       return 'I scored ' + d.score + '/' + d.total + ' on ' + d.catName + ' in the Pratik Chaudhary quiz! ' +
-        'Every question is from his videos \u2014 dekhne se hi aata hai. Can you beat me? https://dhruvrathee.com/quiz.html';
+        'Every question is from his videos \u2014 dekhne se hi aata hai. Can you beat me? https://digititup.com/quiz.html';
     },
     function (d) {
       return d.score + '/' + d.total + ' on ' + d.catName + ' in the Pratik Chaudhary quiz \u2014 not bad, haan?\n' +
-        'Ten questions, four options, zero googling. Show me what you\u2019ve got: https://dhruvrathee.com/quiz.html';
+        'Ten questions, four options, zero googling. Show me what you\u2019ve got: https://digititup.com/quiz.html';
     },
     function (d) {
       return 'Tested myself on ' + d.catName + ' in the Pratik Chaudhary quiz and got ' + d.score + '/' + d.total + '.\n' +
-        'Ab pata chalega videos kaun dhyaan se dekhta hai. Your turn: https://dhruvrathee.com/quiz.html';
+        'Ab pata chalega videos kaun dhyaan se dekhta hai. Your turn: https://digititup.com/quiz.html';
     }
   ];
 

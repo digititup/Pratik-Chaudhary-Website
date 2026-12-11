@@ -1,5 +1,5 @@
 /* ============================================================================
-   dhruvrathee.com — quiz engine
+   digititup.com — quiz engine
    ----------------------------------------------------------------------------
    Reads data/quiz.json:
      { config:{perRound}, categories:[{id,name,emoji,tag}],
@@ -832,7 +832,7 @@ var DRQ = (function () {
   function shareDaily(r) {
     if (typeof DRQSHARE !== 'undefined') { DRQSHARE.direct(dailyShareData(r)); return; }
     var text = r.shareText || ('Pratik Chaudhary Daily Quiz (' + dailyDateLabel() + ') \u2014 ' + r.score + '/' + r.total + '\n' +
-      dailyEmojiGrid(r.marks || []) + '\nCan you beat me? https://dhruvrathee.com/quiz.html#daily');
+      dailyEmojiGrid(r.marks || []) + '\nCan you beat me? https://digititup.com/quiz.html#daily');
     if (navigator.share) { navigator.share({ text: text }).catch(function () {}); return; }
     if (navigator.clipboard) navigator.clipboard.writeText(text).catch(function () {});
   }
@@ -880,7 +880,7 @@ var DRQ = (function () {
     var c = catById(state.cat);
     var name = state.cat === 'mix' ? 'the full mix' : c.name;
     var text = 'I scored ' + state.score + '/' + state.qs.length + ' on ' + name +
-      ' in the Pratik Chaudhary quiz. Can you beat me? https://dhruvrathee.com/quiz.html';
+      ' in the Pratik Chaudhary quiz. Can you beat me? https://digititup.com/quiz.html';
     if (navigator.share) { navigator.share({ text: text }).catch(function () {}); return; }
     if (navigator.clipboard) {
       navigator.clipboard.writeText(text).then(function () {

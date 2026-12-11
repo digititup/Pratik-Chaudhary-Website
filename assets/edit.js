@@ -1,5 +1,5 @@
 /* ============================================================================
-   dhruvrathee.com — inline text editing
+   digititup.com — inline text editing
    ----------------------------------------------------------------------------
    Click "Edit text", change anything on the page, then "Save + download" to get
    a copy of this page's HTML with your edits baked in. Replace the file in the

@@ -51,15 +51,33 @@
     }
   ],
   "config": {
-    "latestNumber": 15,
-    "latestVideoId": "2tZMlG5KZBU",
+    "latestNumber": 45,
+    "latestVideoId": "dsi5a-r1C1o",
     "autoNumberFloor": 1,
-    "note": "Official videos catalog for Pratik Chaudhary channel."
+    "note": "Official videos catalog for Pratik Chaudhary channel.",
+    "channelStats": {
+      "asOf": "2026-12-10",
+      "youtube": {
+        "subscribers": 1920,
+        "videos": 165,
+        "lifetimeViews": 286203
+      },
+      "facebook": {
+        "followers": 15000,
+        "reelViews": 9372181,
+        "note": "Lifetime plays across all 196 reels on the page (signed-in Reels tab), read 10 Dec 2026",
+        "reels": 196
+      },
+      "combinedViews": 9658384,
+      "combinedFollowers": 16920
+    }
   },
-  "corrections": [
-
-  ],
+  "corrections": [],
   "shorts": [
+    "510ouPJD2nk",
+    "srWeZVLZRM0",
+    "UCj2v6WElq0",
+    "SO6ihk81pFU",
     "-ysj9kfpgzo",
     "ZiwaBCvdEtU",
     "GSl17LsbpE4",
@@ -69,6 +87,307 @@
     "UkJWCBmipMc"
   ],
   "videos": [
+    {
+      "number": 45,
+      "videoId": "dsi5a-r1C1o",
+      "title": "AI युगमा बन्नुस् TOP 1% 😎",
+      "category": "tech",
+      "date": "2026-12-10",
+      "views": 8,
+      "length": "4:26",
+      "fbViews": 3000,
+      "shortViews": 51
+    },
+    {
+      "number": 44,
+      "videoId": "OQH5rYw1Jx4",
+      "title": "गाडीको फ्याक्ट्रीबाट चिया पसलसम्म: QR Code को कथा 😮",
+      "category": "tech",
+      "date": "2026-12-09",
+      "views": 141,
+      "length": "4:53",
+      "fbViews": 18000
+    },
+    {
+      "number": 43,
+      "videoId": "agO9_PnPO9g",
+      "title": "AI को युगमा कसरी जित्ने? watch to win in 2027!",
+      "category": "tech",
+      "date": "2026-12-08",
+      "views": 266,
+      "length": "4:25",
+      "fbViews": 11300,
+      "shortViews": 713
+    },
+    {
+      "number": 42,
+      "videoId": "8HDRIomCrkQ",
+      "title": "टेबल छैन, कुर्सी छैन, तर रेस्टुरेन्ट? Cloud Kitchen को गोप्य खेल",
+      "category": "world",
+      "date": "2026-12-07",
+      "views": 3119,
+      "length": "4:29",
+      "fbViews": 38000
+    },
+    {
+      "number": 41,
+      "videoId": "Sxfic1k8VXs",
+      "title": "Why Pilots NEVER Land During an Earthquake (Viral LAX Delta 1972 Explained)",
+      "category": "science",
+      "date": "2026-12-06",
+      "views": 178,
+      "length": "3:38",
+      "fbViews": 27000,
+      "shortViews": 442
+    },
+    {
+      "number": 40,
+      "videoId": "1aZPqDfLEvE",
+      "title": "AI ले Nepal मा यी Jobs खाइसक्यो! तपाईंको पालो कहिले? (2026)",
+      "category": "tech",
+      "date": "2026-12-05",
+      "views": 853,
+      "length": "10:44",
+      "fbViews": 64000
+    },
+    {
+      "number": 39,
+      "videoId": "5WomGTbovjw",
+      "title": "1 lakh → 45 lakh? Buffett ले सिकाएको compounding 😮",
+      "category": "world",
+      "date": "2026-12-04",
+      "views": 450,
+      "length": "2:47",
+      "fbViews": 12600,
+      "shortViews": 512
+    },
+    {
+      "number": 38,
+      "videoId": "ILVfCAJElUA",
+      "title": "फुट्नुअघि नै  पानी घटाउने, How? 😳",
+      "category": "environment",
+      "date": "2026-12-03",
+      "views": 229,
+      "length": "3:26",
+      "fbViews": 15900
+    },
+    {
+      "number": 37,
+      "videoId": "ivj91xM66zM",
+      "title": "१४५ दिन बन्द 🤒",
+      "category": "society",
+      "date": "2026-12-02",
+      "views": 1090,
+      "length": "4:46",
+      "fbViews": 54000
+    },
+    {
+      "number": 36,
+      "videoId": "piLsg3-RCRQ",
+      "title": "IIT अब नेपालमै? (तर BTech होइन!) 😳",
+      "category": "society",
+      "date": "2026-12-02",
+      "views": 2032,
+      "length": "4:00",
+      "fbViews": 73600
+    },
+    {
+      "number": 35,
+      "videoId": "clV7OGvSolA",
+      "title": "आफैंले बनाएको AI देखेर CEO नै डराए! (Claude Update Paused Explained)",
+      "category": "tech",
+      "date": "2026-12-01",
+      "views": 2329,
+      "length": "4:07",
+      "fbViews": 19600
+    },
+    {
+      "number": 34,
+      "videoId": "48LiRMA258Q",
+      "title": "पहिलो पटक एक्लै केबलकारमा बन्दीपुर (एक्लै डर लाग्यो?) 🤒",
+      "category": "stories",
+      "date": "2026-12-01",
+      "views": 63,
+      "length": "18:10"
+    },
+    {
+      "number": 33,
+      "videoId": "_WBVNurWLCA",
+      "title": "देश धनी, भान्सा किन महँगो? 😳",
+      "category": "world",
+      "date": "2026-11-30",
+      "views": 2147,
+      "length": "3:49",
+      "fbViews": 13000
+    },
+    {
+      "number": 32,
+      "videoId": "-uBiATOgKNM",
+      "title": "स्वर्गद्वारी पुगियो 😮",
+      "category": "stories",
+      "date": "2026-11-28",
+      "views": 76,
+      "length": "9:49"
+    },
+    {
+      "number": 31,
+      "videoId": "SF0ZxxuGKH8",
+      "title": "अयोध्या–जनकपुर सिधा रेल 'सरयू-कमला एक्सप्रेस': रुट, समय र टिकट काट्ने तरिका | Sarayu-Kamala Express",
+      "category": "world",
+      "date": "2026-11-27",
+      "views": 369,
+      "length": "3:27",
+      "fbViews": 15000
+    },
+    {
+      "number": 30,
+      "videoId": "qU4_9hUVkEY",
+      "title": "EV Scooter vs Petrol Scooter Ultimate Guide in Nepali 😳",
+      "category": "tech",
+      "date": "2026-11-26",
+      "views": 5483,
+      "length": "14:57",
+      "fbViews": 445000
+    },
+    {
+      "number": 29,
+      "videoId": "Vmet5AJi05g",
+      "title": "Nvidia ले किन 10 दिनमै Jensen Huang लाई फेरि CEO बनायो? (+33% Stock Surge Explained)",
+      "category": "tech",
+      "date": "2026-11-25",
+      "views": 170,
+      "length": "4:02",
+      "fbViews": 6900
+    },
+    {
+      "number": 28,
+      "videoId": "k2UQoAvpHRM",
+      "title": "भैरहवाको आकाश खुल्यो: India ले किन बल्ल दियो Two-Way Air Route? (Real Catch Explained)",
+      "category": "politics",
+      "date": "2026-11-24",
+      "views": 3330,
+      "length": "4:16",
+      "fbViews": 75000
+    },
+    {
+      "number": 27,
+      "videoId": "pO1AQ1A0UPc",
+      "title": "These Companies Pay the Highest Tax in Nepal (Full 2083 List)",
+      "category": "world",
+      "date": "2026-11-23",
+      "views": 216,
+      "length": "4:16",
+      "fbViews": 9800
+    },
+    {
+      "number": 26,
+      "videoId": "OryCs6uHhNI",
+      "title": "Everything about China's 19-Seat Electric Plane Just Flew — Is it for Nepal?",
+      "category": "science",
+      "date": "2026-11-22",
+      "views": 33,
+      "length": "5:23",
+      "fbViews": 46000
+    },
+    {
+      "number": 25,
+      "videoId": "6Y3hDD442AY",
+      "title": "कमाइ रु ५० हजार, खर्च १ लाख: 'धनी देखिने' भ्रमको मूल्य",
+      "category": "society",
+      "date": "2026-11-20",
+      "views": 1084,
+      "length": "5:58",
+      "fbViews": 10000
+    },
+    {
+      "number": 24,
+      "videoId": "kt3QEXIedHk",
+      "title": "Exploring GTA 6 World: Leonida Map, Regions & Everything You Can Do on Launch Day!",
+      "category": "tech",
+      "date": "2026-11-19",
+      "views": 690,
+      "length": "5:23",
+      "fbViews": 5700
+    },
+    {
+      "number": 23,
+      "videoId": "z_js1Cy8wWM",
+      "title": "किन मासिक रु ५०,००० नेपालमा नयाँ Middle Class बन्यो?",
+      "category": "world",
+      "date": "2026-11-16",
+      "views": 16310,
+      "length": "6:41",
+      "fbViews": 328000
+    },
+    {
+      "number": 22,
+      "videoId": "0WA_DiAo3_c",
+      "title": "१५ वर्षकी केटीले Facebook को पैसाले गाउँको पुल बनाइन्",
+      "category": "society",
+      "date": "2026-11-14",
+      "views": 120,
+      "length": "5:28"
+    },
+    {
+      "number": 21,
+      "videoId": "x1ZPiIqmun8",
+      "title": "भाइटीकाको न्यूरोसाइन्स: Why Siblings Forgive",
+      "category": "science",
+      "date": "2026-11-11",
+      "views": 46,
+      "length": "4:56",
+      "fbViews": 6000
+    },
+    {
+      "number": 20,
+      "videoId": "rhD8SYs8uh0",
+      "title": "देउसी-भैलो कसरी जबरजस्ती चन्दा संकलन बन्यो? #DeusiBhailo #TiharCulture #NepalSociety",
+      "category": "society",
+      "date": "2026-11-10",
+      "views": 123,
+      "length": "3:42",
+      "fbViews": 122000
+    },
+    {
+      "number": 19,
+      "videoId": "Nz020218nuM",
+      "title": "काग र कुकुर नपुजेको भए के हुन्थ्यो? #tihar #NepalCulture #ScienceBehindTraditions",
+      "category": "science",
+      "date": "2026-11-08",
+      "views": 206,
+      "length": "4:19",
+      "fbViews": 6900
+    },
+    {
+      "number": 18,
+      "videoId": "eP9JLXPDLJM",
+      "title": "नेपालका नयाँ ६ वटा 8000m हिमाल के हुन्?",
+      "category": "environment",
+      "date": "2026-11-07",
+      "views": 2076,
+      "length": "5:14",
+      "fbViews": 24000
+    },
+    {
+      "number": 17,
+      "videoId": "mRwhygUnZxY",
+      "title": "डोल्पा जेल ब्रेक: १५ प्रहरीको अगाडि ८ कैदी कसरी सुरुङ खनेर भागे? Explained !",
+      "category": "politics",
+      "date": "2026-11-06",
+      "views": 156,
+      "length": "4:33",
+      "fbViews": 22000
+    },
+    {
+      "number": 16,
+      "videoId": "zLb6X29rEW4",
+      "title": "४,००० करोडको रामायण: हलिउड टिम, VFX र मेरो First Day First Show Review!",
+      "category": "stories",
+      "date": "2026-11-05",
+      "views": 560,
+      "length": "11:49",
+      "fbViews": 72000
+    },
     {
       "number": 15,
       "videoId": "2tZMlG5KZBU",
@@ -109,7 +428,9 @@
       "videoId": "GSl17LsbpE4",
       "title": "Indian Number Plate Cars in Nepal: Customs, Rules & Taxation",
       "category": "world",
-      "date": "2026-08-24"
+      "date": "2026-08-24",
+      "views": 2824,
+      "short": true
     },
     {
       "number": 9,
@@ -130,7 +451,8 @@
       "videoId": "CXJo3bXvOi0",
       "title": "Decoding the Real Cost of a 25-Minute Domestic Flight in Nepal",
       "category": "world",
-      "date": "2026-08-21"
+      "date": "2026-08-21",
+      "fbViews": 6800
     },
     {
       "number": 6,
@@ -158,7 +480,10 @@
       "videoId": "kv2hh62Tfak",
       "title": "What Nirmal Purja Actually Achieved: The 14 Peaks Record",
       "category": "stories",
-      "date": "2026-08-03"
+      "date": "2026-08-03",
+      "views": 5296,
+      "short": true,
+      "fbViews": 24000
     },
     {
       "number": 2,
@@ -173,6 +498,543 @@
       "title": "Digital Driving License & Smart Card Systems in Nepal",
       "category": "politics",
       "date": "2026-08-01"
+    },
+    {
+      "videoId": "F3QrT157bJI",
+      "title": "Rs 500 Ma NPJ to KTM in an EV 🤯",
+      "category": "tech",
+      "date": "2025-11-01",
+      "views": 51264,
+      "length": "1:30",
+      "short": true,
+      "fbViews": 59000
+    },
+    {
+      "videoId": "7ps8Xp76fuc",
+      "title": "Lipulekh dispute: Nepal 🇳🇵 vs India 🇮🇳",
+      "category": "politics",
+      "date": "2026-05-05",
+      "views": 31388,
+      "length": "1:35",
+      "short": true,
+      "fbViews": 105000
+    },
+    {
+      "videoId": "6pDD5gPbV-M",
+      "title": "1600 Neta ka Jagir Gone 🇳🇵",
+      "category": "politics",
+      "date": "2026-05-04",
+      "views": 11700,
+      "length": "1:35",
+      "short": true,
+      "fbViews": 12000
+    },
+    {
+      "videoId": "kPijUoqayOM",
+      "title": "Dark Reality of IT Jobs in Nepal 😔",
+      "category": "tech",
+      "date": "2025-11-03",
+      "views": 10094,
+      "length": "9:22"
+    },
+    {
+      "videoId": "NK8dD5vUsPw",
+      "title": "Nepal's Most Luxury Hotel On Earth 🇳🇵",
+      "category": "stories",
+      "date": "2026-07-28",
+      "views": 6571,
+      "length": "1:21",
+      "short": true,
+      "fbViews": 53000
+    },
+    {
+      "videoId": "e6RtTvomFzc",
+      "title": "Yatri P2: 3.0 kWh, 3.7 kWh, कि 5.2 kWh? ⚡🛵",
+      "category": "tech",
+      "date": "2026-09-18",
+      "views": 5980,
+      "length": "2:04",
+      "short": true,
+      "fbViews": 37000
+    },
+    {
+      "videoId": "bCJ4vGvOwLk",
+      "title": "Nepali Civic Sense A Roast Video 😔",
+      "category": "society",
+      "date": "2025-11-07",
+      "views": 5341,
+      "length": "9:20"
+    },
+    {
+      "videoId": "P3Tr2VG7GC0",
+      "title": "Good Morning by Home Minister Sudan Gurung ✌️",
+      "category": "politics",
+      "date": "2026-04-02",
+      "views": 4690,
+      "length": "0:57",
+      "short": true,
+      "fbViews": 173000
+    },
+    {
+      "videoId": "dOrQ9g06Sx8",
+      "title": "Nepal's Biggest Dumping Site 😲",
+      "category": "environment",
+      "date": "2026-03-15",
+      "views": 4279,
+      "length": "1:14",
+      "short": true,
+      "fbViews": 94000
+    },
+    {
+      "videoId": "dXNKgdlzy5o",
+      "title": "Accidental EV Revolution in Nepal 🇳🇵",
+      "category": "tech",
+      "date": "2026-06-18",
+      "views": 3628,
+      "length": "7:08",
+      "fbViews": 47000
+    },
+    {
+      "videoId": "Pumq1tFi45M",
+      "title": "The Red Bull Mystery: 0 Factories, 12 Billion Cans! ⚡",
+      "category": "world",
+      "date": "2026-11-01",
+      "views": 3623,
+      "length": "0:43",
+      "short": true
+    },
+    {
+      "videoId": "Or5H-tkyAYY",
+      "title": "iPhone Duo Price in Nepal 🇳🇵",
+      "category": "tech",
+      "date": "2026-09-10",
+      "views": 3576,
+      "length": "1:13",
+      "short": true,
+      "fbViews": 9000
+    },
+    {
+      "videoId": "z-tqK6V1g7I",
+      "title": "Pilot हरू नै झगडा गर्दा जहाज कसरी बच्छ?",
+      "category": "science",
+      "date": "2026-10-02",
+      "views": 3314,
+      "length": "3:50",
+      "fbViews": 495000
+    },
+    {
+      "videoId": "RKrcI8Ejd2o",
+      "title": "I Investigated Reality of Food Delivery Apps in Nepal🕵️",
+      "category": "world",
+      "date": "2025-11-22",
+      "views": 3039,
+      "length": "28:48"
+    },
+    {
+      "videoId": "VV3VaM8xSLM",
+      "title": "Disciplined Nepal ❣️",
+      "category": "society",
+      "date": "2026-03-20",
+      "views": 2740,
+      "length": "0:51",
+      "short": true,
+      "fbViews": 535000
+    },
+    {
+      "videoId": "468_kWNXDN8",
+      "title": "स्विट्जरल्यान्डबाट आएको टनेल-रेस्क्यु ड्रोनले पहिरोमा किन काम गर्न सक्दैन?",
+      "category": "science",
+      "date": "2026-09-07",
+      "views": 2663,
+      "length": "0:56",
+      "short": true,
+      "fbViews": 11000
+    },
+    {
+      "videoId": "Kf9xGipOZyc",
+      "title": "NRB को नयाँ १००० नोट: ५ सेकेन्डमा सक्कली कसरी चिन्ने?",
+      "category": "world",
+      "date": "2026-10-04",
+      "views": 2608,
+      "length": "3:48",
+      "fbViews": 30700
+    },
+    {
+      "videoId": "69PTXmwpzEA",
+      "title": "Behind the Scenes of Ramayana Part 1: Rise of Legend 🔥",
+      "category": "stories",
+      "date": "2026-11-05",
+      "views": 2579,
+      "length": "2:55",
+      "short": true,
+      "fbViews": 29000
+    },
+    {
+      "videoId": "rEKltbvUXuM",
+      "title": "Life is Easy Not Hard a Story of TedTalk by Jon Jandai 😊",
+      "category": "society",
+      "date": "2025-12-17",
+      "views": 2381,
+      "length": "0:38",
+      "short": true,
+      "fbViews": 114000
+    },
+    {
+      "videoId": "sbjZNVdELaQ",
+      "title": "I Invesigated the MOST EXPENSIVE Malls in Nepal and Here's What I Found 😔",
+      "category": "world",
+      "date": "2026-02-10",
+      "views": 1759,
+      "length": "9:30"
+    },
+    {
+      "videoId": "LfqyVAlEPpw",
+      "title": "दशैंको १५ दिन र १ वर्षको ऋण: The Middle-Class Trap",
+      "category": "world",
+      "date": "2026-10-19",
+      "views": 1138,
+      "length": "4:28",
+      "fbViews": 10000
+    },
+    {
+      "videoId": "pGZXaADNXu4",
+      "title": "Pheriche Helicopter Collision: खुला हिमालमा २ चपर किन ठोक्किए?",
+      "category": "environment",
+      "date": "2026-11-03",
+      "views": 423,
+      "length": "4:58",
+      "fbViews": 559000
+    },
+    {
+      "videoId": "1BoCRxF0Zes",
+      "title": "Balen Gov to Bring 30 Lakhs Car in 10 Lakhs ?😲",
+      "category": "politics",
+      "date": "2026-03-12",
+      "views": 1437,
+      "length": "1:45",
+      "short": true,
+      "fbViews": 421000
+    },
+    {
+      "videoId": "ge_QwsiXpt4",
+      "title": "8.5 Arba ko Balen Gov ko New Samsad Bhawan 😲",
+      "category": "politics",
+      "date": "2026-03-13",
+      "views": 1209,
+      "length": "1:53",
+      "short": true,
+      "fbViews": 408000
+    },
+    {
+      "videoId": "8ghmwr5ku4g",
+      "title": "The Truth Behind 13.5 Lakh Helicopter Ride 🚁",
+      "category": "society",
+      "date": "2026-10-14",
+      "views": 1893,
+      "length": "1:00",
+      "short": true,
+      "fbViews": 320000
+    },
+    {
+      "videoId": "xYEhqICArU0",
+      "title": "हात्तीको मृत्युले गाउँले किन त्रसित?",
+      "category": "environment",
+      "date": "2026-09-20",
+      "views": 355,
+      "length": "1:25",
+      "short": true,
+      "fbViews": 298000
+    },
+    {
+      "videoId": "Ets1i0V_pr8",
+      "title": "Mystery Behind Free QR Payments in Nepal 🇳🇵",
+      "category": "tech",
+      "date": "2026-09-16",
+      "views": 759,
+      "length": "2:27",
+      "short": true,
+      "fbViews": 266000
+    },
+    {
+      "videoId": "hkq4yzYp3Ow",
+      "title": "Good Governance ✌️",
+      "category": "politics",
+      "date": "2026-04-01",
+      "views": 909,
+      "length": "1:24",
+      "short": true,
+      "fbViews": 128000
+    },
+    {
+      "videoId": "_wmSesFKfS4",
+      "title": "PM Balen's Subidhaharu 🔥",
+      "category": "politics",
+      "date": "2026-03-27",
+      "views": 1186,
+      "length": "2:40",
+      "short": true,
+      "fbViews": 88000
+    },
+    {
+      "videoId": "RYx9JMVaKbE",
+      "title": "Nepal Happiest Country in South Asia 😲 but wait! asia",
+      "category": "society",
+      "date": "2026-03-23",
+      "views": 1222,
+      "length": "1:05",
+      "short": true,
+      "fbViews": 62000
+    },
+    {
+      "videoId": "htPLCYu4AcA",
+      "title": "बिजुली सस्तो हुँदा पनि ग्यासकै लाइन?",
+      "category": "world",
+      "date": "2026-09-09",
+      "views": 321,
+      "length": "1:07",
+      "short": true,
+      "fbViews": 56000
+    },
+    {
+      "videoId": "5F-6JOdUwsk",
+      "title": "नेपालबाट ओस्कारको लागि छानिएको ‘Elephants in the Fog’ बारे",
+      "category": "stories",
+      "date": "2026-09-13",
+      "views": 208,
+      "length": "1:03",
+      "short": true,
+      "fbViews": 55000
+    },
+    {
+      "videoId": "pJTW5_VuUig",
+      "title": "३५७ दिन लुकाइने काठमाडौँको 'Secret God' 👺",
+      "category": "stories",
+      "date": "2026-09-26",
+      "views": 121,
+      "length": "2:48",
+      "short": true,
+      "fbViews": 44000
+    },
+    {
+      "videoId": "Xq-ZOIDW458",
+      "title": "Upcoming PM Balen's Dream Cabinet Imagined by Genz's of Nepal 😮",
+      "category": "politics",
+      "date": "2026-03-16",
+      "views": 1106,
+      "length": "2:47",
+      "short": true,
+      "fbViews": 38000
+    },
+    {
+      "videoId": "Fb6uiTPmn8A",
+      "title": "नेपालको हाइड्रोपावर सपनामाथि प्रकृति र पुरानो इन्जिनियरिङको ठूलो झट्का🇳🇵",
+      "category": "environment",
+      "date": "2026-09-21",
+      "views": 116,
+      "length": "1:15",
+      "short": true,
+      "fbViews": 31000
+    },
+    {
+      "videoId": "44fevgxKHNw",
+      "title": "Starlink ले नेपालमा फ्रि इन्टरनेट दिँदा सरकारले किन अनुमति दिएन?",
+      "category": "tech",
+      "date": "2026-09-06",
+      "views": 1324,
+      "length": "1:42",
+      "short": true,
+      "fbViews": 31000
+    },
+    {
+      "videoId": "oNGUyIWqZzs",
+      "title": "Samsad Meeting 🇳🇵",
+      "category": "politics",
+      "date": "2026-04-03",
+      "views": 1776,
+      "length": "0:59",
+      "short": true,
+      "fbViews": 30000
+    },
+    {
+      "videoId": "QXAc0jkZMI0",
+      "title": "Kathmandu को Traffic Lights किन सधैं बन्द हुन्छन्? (The Engineering Failure)",
+      "category": "science",
+      "date": "2026-07-08",
+      "views": 49,
+      "length": "6:02",
+      "fbViews": 27000
+    },
+    {
+      "videoId": "c6XH84lodNM",
+      "title": "Nepal 🇳🇵 Politics Famous in India 🇮🇳",
+      "category": "politics",
+      "date": "2026-04-13",
+      "views": 919,
+      "length": "0:34",
+      "short": true,
+      "fbViews": 27000
+    },
+    {
+      "videoId": "vYh7ICNL3nM",
+      "title": "Is Drishyam Real Story 🕵🏻‍♂️",
+      "category": "stories",
+      "date": "2026-10-08",
+      "views": 463,
+      "length": "3:51",
+      "fbViews": 25800
+    },
+    {
+      "videoId": "RpzSqFEsuZw",
+      "title": "Budhigandaki बाढीको असली कारण के हो?",
+      "category": "environment",
+      "date": "2026-10-12",
+      "views": 134,
+      "length": "4:18",
+      "fbViews": 25500
+    },
+    {
+      "videoId": "qgY6bW2Rk5A",
+      "title": "Kathmandu ko Ghar Vitra 21 KG Gold Refinery?",
+      "category": "world",
+      "date": "2026-10-10",
+      "views": 485,
+      "length": "3:53",
+      "fbViews": 24700
+    },
+    {
+      "videoId": "IwtrbsX3cvY",
+      "title": "Sunsari Danga Issue 😢",
+      "category": "society",
+      "date": "2026-07-30",
+      "views": 1246,
+      "length": "1:46",
+      "short": true,
+      "fbViews": 20000
+    },
+    {
+      "videoId": "HSPOY-RuuaM",
+      "title": "Must Learn Thing from Switzerland 🇨🇭",
+      "category": "society",
+      "date": "2025-12-14",
+      "views": 724,
+      "length": "0:59",
+      "short": true,
+      "fbViews": 20000
+    },
+    {
+      "videoId": "NiISFjTMPJk",
+      "title": "दशैँमा तास खेल्दा दिमागमा के हुन्छ? The Psychology of Gambling",
+      "category": "science",
+      "date": "2026-10-21",
+      "views": 34,
+      "length": "4:19",
+      "fbViews": 19000
+    },
+    {
+      "videoId": "WrQenuPOcVY",
+      "title": "Why Gen-Z Stopped Flying Kites: दशैंको चङ्गा रहस्य!",
+      "category": "society",
+      "date": "2026-09-30",
+      "views": 170,
+      "length": "3:27",
+      "fbViews": 18700
+    },
+    {
+      "videoId": "7jMLw9_T_T0",
+      "title": "COD अर्डर कसरी हतियार बन्यो? The Influencer Nightmare",
+      "category": "tech",
+      "date": "2026-10-15",
+      "views": 37,
+      "length": "5:08",
+      "fbViews": 18700
+    },
+    {
+      "videoId": "8hhECiS8BIw",
+      "title": "Healthworkers Haru Lai Nepal ma Khatra 🇳🇵",
+      "category": "society",
+      "date": "2026-05-07",
+      "views": 1048,
+      "length": "2:34",
+      "short": true,
+      "fbViews": 18100
+    },
+    {
+      "videoId": "wntEAsvKqI0",
+      "title": "Dashain Flight Ticket vs Thailand Tour?! ✈️😂",
+      "category": "world",
+      "date": "2026-09-29",
+      "views": 58,
+      "length": "2:15",
+      "fbViews": 18000
+    },
+    {
+      "videoId": "NNvmuM50tr8",
+      "title": "Rich Mantris of Nepal 🇳🇵",
+      "category": "politics",
+      "date": "2026-04-18",
+      "views": 1534,
+      "length": "1:41",
+      "short": true,
+      "fbViews": 15000
+    },
+    {
+      "videoId": "FzLVpWn2Dd8",
+      "title": "Industry Revive of Nepal 🇳🇵",
+      "category": "world",
+      "date": "2026-04-12",
+      "views": 1384,
+      "length": "1:40",
+      "short": true,
+      "fbViews": 13000
+    },
+    {
+      "videoId": "QQquHh4YGcw",
+      "title": "Why any Airplane Retires?",
+      "category": "science",
+      "date": "2026-03-19",
+      "views": 1822,
+      "length": "2:03",
+      "short": true,
+      "fbViews": 13000
+    },
+    {
+      "videoId": "P1TO3mJh4MM",
+      "title": "के Tesla Roadster साँच्चै उड्न सक्छ? (SpaceX Thrusters Explained)",
+      "category": "science",
+      "date": "2026-10-17",
+      "views": 184,
+      "length": "3:47",
+      "fbViews": 12000
+    },
+    {
+      "videoId": "Bjs9BLvP9Ns",
+      "title": "Urja Sankat 🇳🇵",
+      "category": "world",
+      "date": "2026-04-03",
+      "views": 1506,
+      "length": "1:06",
+      "short": true,
+      "fbViews": 12000
+    },
+    {
+      "videoId": "_Z1DTQ2b6DQ",
+      "title": "Debt Trap of the World 🗺️",
+      "category": "world",
+      "date": "2026-04-08",
+      "views": 1347,
+      "length": "2:36",
+      "short": true,
+      "fbViews": 11000
+    },
+    {
+      "videoId": "e7VUCcHVB-4",
+      "title": "Modern Nepal Police 😲",
+      "category": "tech",
+      "date": "2026-03-25",
+      "views": 906,
+      "length": "1:35",
+      "short": true,
+      "fbViews": 10000
     }
   ]
 }

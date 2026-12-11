@@ -1,5 +1,5 @@
 /* ============================================================================
-   dhruvrathee.com — video engine
+   digititup.com — video engine
    ----------------------------------------------------------------------------
    THE VIDEO LIST — where it comes from:
    update-videos.command (run before every deploy) fetches the YouTube feed on
@@ -40,8 +40,8 @@ var DR = (function () {
   'use strict';
 
   var CHANNELS = {
-    main:  'UCGIYcCYLaJklwVXdjf2Qp4A',   // youtube.com/@dhruvrathee
-    vlogs: 'UCGIYcCYLaJklwVXdjf2Qp4A'    // youtube.com/@dhruvratheevlogs
+    main:  'UCGIYcCYLaJklwVXdjf2Qp4A',   // youtube.com/@PratikkChaudhary
+    vlogs: 'UCGIYcCYLaJklwVXdjf2Qp4A'    // youtube.com/@PratikkChaudhary
   };
 
   function feedUrl(id) { return 'https://www.youtube.com/feeds/videos.xml?channel_id=' + id; }
@@ -550,10 +550,11 @@ var DR = (function () {
 
   /* ---------- home ---------- */
 
-  function renderHome(sel) {
+  function renderHome(sel, n) {
+    n = n || 3;
     var el = document.querySelector(sel);
     if (!el) return;
-    el.innerHTML = skeletons(3);
+    el.innerHTML = skeletons(n);
     loadVideoData().then(function (d) {
       function paint(items) {
         var list = merge(items || [], d.manifest);
@@ -563,7 +564,7 @@ var DR = (function () {
             '<a href="https://www.youtube.com/@PratikkChaudhary" target="_blank" rel="noopener">Open the YouTube channel</a> instead.</span></div>';
           return;
         }
-        el.innerHTML = list.slice(0, 3).map(function (v, i) { return card(v, i, {}); }).join('');
+        el.innerHTML = list.slice(0, n).map(function (v, i) { return card(v, i, {}); }).join('');
         reveal(el);
         probePdfs(el);
       }

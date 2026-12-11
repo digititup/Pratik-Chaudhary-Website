@@ -1,4 +1,4 @@
-/* dhruvrathee.com — Firebase Analytics (Google Analytics 4)
+/* digititup.com — Firebase Analytics (Google Analytics 4)
    Loaded on every page as:  <script type="module" src="/assets/analytics.js"></script>
 
    What it records:

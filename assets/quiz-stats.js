@@ -1,5 +1,5 @@
 /* ============================================================================
-   dhruvrathee.com — quiz analytics (global scoreboard)
+   digititup.com — quiz analytics (global scoreboard)
    ----------------------------------------------------------------------------
    Counts every completed round in Firebase Realtime Database and feeds the
    scoreboard on the quiz page: rounds played, score distribution, averages,
